@@ -1,0 +1,19 @@
+name = "Megastar_ZX-HY2.0-8PWT_1x08_P2.00mm_Horizontal"
+category = "CHIPSAlliance_Connector"
+output = "CHIPSAlliance_Connector.3dshapes/Megastar_ZX-HY2.0-8PWT_1x08_P2.00mm_Horizontal.step"
+license = "Apache-2.0"
+dimensional_reference = "https://www.lcsc.com/datasheet/C7429575.pdf"
+appearance_reference = "https://item.szlcsc.com/8427492.html"
+expected_bounds = [-10.0, -5.4, 0.0, 10.0, 5.1, 5.2]
+expected_solids = 11
+
+# sRGB is exported in STEP. Metallic and roughness are for physically based previews.
+[materials.natural_lcp]
+srgb = [0.87, 0.85, 0.80]
+metallic = 0.0
+roughness = 0.55
+
+[materials.tin_plated_brass]
+srgb = [0.81, 0.82, 0.83]
+metallic = 0.92
+roughness = 0.30
