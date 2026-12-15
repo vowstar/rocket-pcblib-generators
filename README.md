@@ -15,6 +15,9 @@ The library distributes STEP files. This repository contains their geometry cons
 | Connector | Megastar ZX-HY2.0-8PWT |
 | Inductor_SMD | Sunlord WPN252010U |
 | LED | Worldsemi WS2812B-1313-V6 |
+| Oscillator | Skyworks Si569, 5 x 7 mm |
+| Oscillator | Silicon Labs Si570, 5 x 7 mm |
+| Oscillator | TI LMK61E2, SIA0008B |
 | Oscillator | YXC YSO230LR |
 | Package_DFN_QFN | Espressif ESP32-S31 QFN-80 |
 | Package_DFN_QFN | WCH CH347F |

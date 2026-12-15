@@ -1,0 +1,7 @@
+name = "Skyworks_Si569_5x7mm"
+category = "CHIPSAlliance_Oscillator"
+output = "CHIPSAlliance_Oscillator.3dshapes/Skyworks_Si569_5x7mm.step"
+license = "Apache-2.0"
+dimensional_reference = "https://www.skyworksinc.com/-/media/SkyWorks/SL/documents/public/data-sheets/si569.pdf"
+expected_bounds = [-2.5, -3.5, 0.0, 2.5, 3.5, 1.18]
+expected_solids = 11

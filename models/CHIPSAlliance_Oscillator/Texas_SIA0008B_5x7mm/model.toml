@@ -1,0 +1,7 @@
+name = "Texas_SIA0008B_5x7mm"
+category = "CHIPSAlliance_Oscillator"
+output = "CHIPSAlliance_Oscillator.3dshapes/Texas_SIA0008B_5x7mm.step"
+license = "Apache-2.0"
+dimensional_reference = "https://www.ti.com/lit/ds/symlink/lmk61e2.pdf"
+expected_bounds = [-2.5, -3.5, 0.0, 2.5, 3.5, 1.15]
+expected_solids = 11

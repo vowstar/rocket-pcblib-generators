@@ -1,0 +1,7 @@
+name = "SiliconLabs_Si570_7x5mm"
+category = "CHIPSAlliance_Oscillator"
+output = "CHIPSAlliance_Oscillator.3dshapes/SiliconLabs_Si570_7x5mm.step"
+license = "Apache-2.0"
+dimensional_reference = "https://www.skyworksinc.com/-/media/SkyWorks/SL/documents/public/data-sheets/Si570-71.pdf"
+expected_bounds = [-2.5, -3.5, 0.0, 2.5, 3.5, 1.65]
+expected_solids = 11
