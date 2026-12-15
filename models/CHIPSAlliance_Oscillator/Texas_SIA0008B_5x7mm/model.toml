@@ -4,4 +4,32 @@ output = "CHIPSAlliance_Oscillator.3dshapes/Texas_SIA0008B_5x7mm.step"
 license = "Apache-2.0"
 dimensional_reference = "https://www.ti.com/lit/ds/symlink/lmk61e2.pdf"
 expected_bounds = [-2.5, -3.5, 0.0, 2.5, 3.5, 1.15]
-expected_solids = 11
+expected_solids = 12
+appearance_reference = "https://dam.ti.com/transform/71c2bb03-5940-4277-ba4b-98b60050dbcb/sia0008b-png"
+
+# STEP stores approximate sRGB colors. Finish parameters are for renders.
+[materials.moulding]
+srgb = [0.17, 0.17, 0.18]
+metallic = 0.0
+roughness = 0.63
+
+[materials.substrate]
+srgb = [0.90, 0.85, 0.73]
+metallic = 0.0
+roughness = 0.58
+
+[materials.mask]
+srgb = [0.59, 0.69, 0.65]
+metallic = 0.0
+roughness = 0.48
+
+[materials.terminals]
+# NiAu finish specified for LMK61E2BAA-SIAR.
+srgb = [0.91, 0.76, 0.36]
+metallic = 0.95
+roughness = 0.33
+
+[materials.mark]
+srgb = [0.52, 0.52, 0.53]
+metallic = 0.0
+roughness = 0.72

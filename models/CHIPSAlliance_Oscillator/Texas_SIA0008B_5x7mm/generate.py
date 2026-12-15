@@ -1,36 +1,54 @@
 # SPDX-License-Identifier: Apache-2.0
-"""Assembly envelope for LMK61E2BAA-SIAR.
+"""Generate the TI SIA0008B QFM-8 used by LMK61E2BAA-SIAR.
 
-SIA0008B mechanical drawing, 4221443/B.
-See model.toml for the mechanical reference. KiCad top view has pin 1
-at upper left. Seating plane Z=0. Body height uses the maximum dimension.
-Contact thickness, lid seam, index spot and finishes are illustrative.
-The main terminal centers use the package drawing, not the PCB lands.
+Drawing 4221443/B specifies the nominal plan, maximum overall height,
+terminal sizes and placement. Pin 1 is upper left in the KiCad top view.
+Layer thicknesses, finishes and the flush index inside the specified
+pin 1 area are illustrative. No part-specific text or logo is applied.
 """
-from model_builder import ModelBuilder
+from pathlib import Path
+import tomllib
+
 from FreeCAD import Vector
 import Part
 
-BODY = (0.1, 0.29, 0.19)
-CAP = (0.34, 0.35, 0.37)
-CONTACT = (0.89, 0.70, 0.30)
-MARK = (0.08, 0.08, 0.08)
+from model_builder import ModelBuilder
+
+WIDTH = 5.0
+LENGTH = 7.0
 HEIGHT = 1.15
+SUBSTRATE_TOP = 0.22
+TERMINAL_HEIGHT = 0.05
+MASK_STANDOFF = 0.01
+MARK_DEPTH = 0.01
+CENTERS = (
+    (-1.85, 2.54), (-1.85, 0), (-1.85, -2.54),
+    (1.85, -2.54), (1.85, 0), (1.85, 2.54),
+    (0, 2.865), (0, -2.865),
+)
 
 
 def build(output):
     model = ModelBuilder()
-    box = model.box
-    model.add("Body", box(-2.5, -3.5, 0.05, 5, 7, HEIGHT - 0.20), BODY)
-    model.add("Cover", box(-2.25, -3.25, HEIGHT - 0.15, 4.5, 6.5, 0.14), CAP)
-    spot = Part.makeCylinder(0.27, 0.01, Vector(-1.68, 2.68, HEIGHT - 0.01))
-    model.add("Index", spot, MARK)
-    for pin, (cx, cy) in enumerate((
-        (-1.85, 2.54), (-1.85, 0), (-1.85, -2.54),
-        (1.85, -2.54), (1.85, 0), (1.85, 2.54),
-        (0, 2.865), (0, -2.865),
-    ), start=1):
-        w, h = (1, 1.4) if pin <= 6 else (0.8, 0.8)
-        terminal = box(cx - w / 2, cy - h / 2, 0, w, h, 0.05)
-        model.add(f"Terminal{pin}", terminal, CONTACT)
+    materials = tomllib.loads(Path(__file__).with_name("model.toml").read_text())["materials"]
+    colors = {name: tuple(finish["srgb"]) for name, finish in materials.items()}
+
+    def layer(bottom, top):
+        return model.box(-WIDTH / 2, -LENGTH / 2, bottom, WIDTH, LENGTH, top - bottom)
+
+    mark = Part.makeCylinder(0.27, MARK_DEPTH, Vector(-1.68, 2.68, HEIGHT - MARK_DEPTH))
+    body = layer(SUBSTRATE_TOP, HEIGHT).cut(mark)
+    model.add("Body", body, colors["moulding"])
+    model.add("Substrate", layer(TERMINAL_HEIGHT, SUBSTRATE_TOP), colors["substrate"])
+    model.add("Index", mark, colors["mark"])
+
+    terminals = []
+    for pin, (cx, cy) in enumerate(CENTERS, start=1):
+        w, h = (1.0, 1.4) if pin <= 6 else (0.8, 0.8)
+        terminal = model.box(cx - w / 2, cy - h / 2, 0, w, h, TERMINAL_HEIGHT)
+        terminals.append(terminal)
+        model.add(f"Terminal{pin}", terminal, colors["terminals"])
+
+    mask = layer(MASK_STANDOFF, TERMINAL_HEIGHT).cut(Part.makeCompound(terminals))
+    model.add("Mask", mask, colors["mask"])
     model.export(output)
