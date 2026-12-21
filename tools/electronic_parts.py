@@ -35,6 +35,11 @@ def export(path, source, items):
             objects.append(obj)
         doc.recompute()
         ImportGui.export(objects, str(path))
+        output = Path(path)
+        text = output.read_text().replace(
+            "HEADER;", "HEADER;\n/* SPDX-License-Identifier: Apache-2.0 */", 1
+        )
+        output.write_text("\n".join(line.rstrip() for line in text.splitlines()) + "\n")
     finally:
         App.closeDocument(doc.Name)
 
