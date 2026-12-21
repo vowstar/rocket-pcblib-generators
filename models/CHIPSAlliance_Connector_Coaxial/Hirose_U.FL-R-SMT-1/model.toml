@@ -1,0 +1,17 @@
+name = "Hirose_U.FL-R-SMT-1"
+category = "CHIPSAlliance_Connector_Coaxial"
+output = "CHIPSAlliance_Connector_Coaxial.3dshapes/Hirose_U.FL-R-SMT-1.step"
+license = "Apache-2.0"
+dimensional_reference = "https://www.hirose.com/en/product/series/U.FL"
+expected_bounds = [-1.225, -1.62, 0.0, 1.725, 1.62, 1.25]
+expected_solids = 7
+
+[materials.gold]
+srgb = [0.94, 0.72, 0.25]
+metallic = 0.9
+roughness = 0.29
+
+[materials.ivory]
+srgb = [0.93, 0.91, 0.81]
+metallic = 0.0
+roughness = 0.55

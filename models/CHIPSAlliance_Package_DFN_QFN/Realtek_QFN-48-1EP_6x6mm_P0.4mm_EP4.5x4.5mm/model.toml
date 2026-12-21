@@ -1,0 +1,22 @@
+name = "Realtek_QFN-48-1EP_6x6mm_P0.4mm_EP4.5x4.5mm"
+category = "CHIPSAlliance_Package_DFN_QFN"
+output = "CHIPSAlliance_Package_DFN_QFN.3dshapes/Realtek_QFN-48-1EP_6x6mm_P0.4mm_EP4.5x4.5mm.step"
+license = "Apache-2.0"
+dimensional_reference = "https://datasheet.lcsc.com/datasheet/pdf/e5b36f55f006127f79d40ccf85eac655.pdf"
+expected_bounds = [-3.0, -3.0, 0.0, 3.0, 3.0, 0.85]
+expected_solids = 51
+
+[materials.black]
+srgb = [0.115, 0.115, 0.125]
+metallic = 0.0
+roughness = 0.55
+
+[materials.tin]
+srgb = [0.79, 0.79, 0.78]
+metallic = 0.9
+roughness = 0.29
+
+[materials.mark]
+srgb = [0.72, 0.72, 0.7]
+metallic = 0.0
+roughness = 0.55

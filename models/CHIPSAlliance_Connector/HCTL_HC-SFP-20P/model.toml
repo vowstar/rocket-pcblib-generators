@@ -1,0 +1,23 @@
+name = "HCTL_HC-SFP-20P"
+category = "CHIPSAlliance_Connector"
+output = "CHIPSAlliance_Connector.3dshapes/HCTL_HC-SFP-20P.step"
+license = "Apache-2.0"
+dimensional_reference = "https://datasheet.lcsc.com/datasheet/pdf/7708af1c19695dcdb79086d7d6ae24fd.pdf"
+through_board_features = true
+expected_bounds = [-5.548683, -4.58, -0.9, 5.55, 4.58, 5.35]
+expected_solids = 43
+
+[materials.black]
+srgb = [0.115, 0.115, 0.125]
+metallic = 0.0
+roughness = 0.55
+
+[materials.tin]
+srgb = [0.79, 0.79, 0.78]
+metallic = 0.9
+roughness = 0.29
+
+[materials.gold]
+srgb = [0.94, 0.72, 0.25]
+metallic = 0.9
+roughness = 0.29

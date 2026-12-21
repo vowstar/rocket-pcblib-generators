@@ -1,0 +1,18 @@
+name = "IDC_Header_LAILAN_LAIL-SI-1.27-2X7P-WC"
+category = "CHIPSAlliance_Connector"
+output = "CHIPSAlliance_Connector.3dshapes/IDC_Header_LAILAN_LAIL-SI-1.27-2X7P-WC.step"
+license = "Apache-2.0"
+dimensional_reference = "https://datasheet.lcsc.com/datasheet/pdf/12e5a25a2432984a0b74d74df800c7aa.pdf"
+through_board_features = true
+expected_bounds = [-11.43, -7.17, -2.4, 3.81, 0.2, 5.0]
+expected_solids = 15
+
+[materials.black]
+srgb = [0.115, 0.115, 0.125]
+metallic = 0.0
+roughness = 0.55
+
+[materials.gold]
+srgb = [0.94, 0.72, 0.25]
+metallic = 0.9
+roughness = 0.29

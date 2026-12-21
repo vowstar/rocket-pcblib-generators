@@ -11,8 +11,11 @@ The library distributes STEP files. This repository contains their geometry cons
 | Connector | Hirose FH12-32S-0.5SVA |
 | Connector | Hirose FH34SRJ-24S-0.5SH |
 | Connector | Hanrun HR911105A |
+| Connector | HCTL HC-SFP-01L shielding cage and HC-SFP-20P receptacle |
+| Connector | LAILAN LAIL-SI-1.27-2X7P-WC |
 | Connector | Kangnex WJ15EDGRC-3.81-04P |
 | Connector | Megastar ZX-HY2.0-8PWT |
+| Connector_Coaxial | Hirose U.FL-R-SMT-1 |
 | Inductor_SMD | Sunlord WPN252010U |
 | LED | Worldsemi WS2812B-1313-V6 |
 | Oscillator | Skyworks Si569, 5 x 7 mm |
@@ -20,10 +23,12 @@ The library distributes STEP files. This repository contains their geometry cons
 | Oscillator | TI LMK61E2, SIA0008B |
 | Oscillator | YXC YSO230LR |
 | Package_DFN_QFN | Espressif ESP32-S31 QFN-80 |
+| Package_DFN_QFN | Realtek RTL8211FS-CG QFN-48 |
 | Package_DFN_QFN | WCH CH347F |
 | Package_DFN_QFN | TI RMQ0024A WQFN-24 |
 | Package_SON | WSON-8, 6 x 5 mm |
 | Package_SON | TI DQA0010A USON-10 |
+| Package_SON | TI DSG0008A WSON-8 |
 | Package_SON | TECH PUBLIC DFN2510-10 |
 
 Each model lives in `models/<library-category>/<model-name>/`.

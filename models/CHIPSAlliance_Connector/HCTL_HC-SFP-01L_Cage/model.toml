@@ -1,0 +1,18 @@
+name = "HCTL_HC-SFP-01L_Cage"
+category = "CHIPSAlliance_Connector"
+output = "CHIPSAlliance_Connector.3dshapes/HCTL_HC-SFP-01L_Cage.step"
+license = "Apache-2.0"
+dimensional_reference = "https://datasheet.lcsc.com/datasheet/pdf/ee59a37c4ec71e41f893b36d32aebc27.pdf"
+through_board_features = true
+expected_bounds = [-11.6, -14.42, -3.0, 37.225, 0.18, 9.7]
+expected_solids = 25
+
+[materials.tin]
+srgb = [0.79, 0.79, 0.78]
+metallic = 0.9
+roughness = 0.29
+
+[materials.steel]
+srgb = [0.68, 0.7, 0.72]
+metallic = 0.9
+roughness = 0.29
