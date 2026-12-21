@@ -1,0 +1,35 @@
+name = "SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
+category = "CHIPSAlliance_Button_Switch_SMD"
+output = "CHIPSAlliance_Button_Switch_SMD.3dshapes/SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010.step"
+license = "Apache-2.0"
+dimensional_reference = "https://tech.alpsalpine.com/e/products/detail/SKRTLAE010/"
+appearance_reference = "https://tech.alpsalpine.com/cms.media/product_detail_main_skrtlae010_71c5bc6177.jpg"
+expected_bounds = [-2.25, -2.20, -0.45, 2.25, 1.45, 3.30]
+expected_solids = 8
+through_board_features = true
+
+# Colors are stored in STEP. Metalness and roughness are for rendered previews.
+[materials.faceplate]
+srgb = [0.77, 0.78, 0.795]
+metallic = 0.94
+roughness = 0.28
+
+[materials.housing]
+srgb = [0.145, 0.151, 0.17]
+metallic = 0.0
+roughness = 0.63
+
+[materials.actuator]
+srgb = [0.88, 0.86, 0.79]
+metallic = 0.0
+roughness = 0.51
+
+[materials.terminals]
+srgb = [0.81, 0.82, 0.825]
+metallic = 0.91
+roughness = 0.33
+
+[materials.contacts]
+srgb = [0.82, 0.70, 0.50]
+metallic = 0.88
+roughness = 0.34
