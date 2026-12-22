@@ -9,6 +9,7 @@ The library distributes STEP files. This repository contains their geometry cons
 | --- | --- |
 | Button_Switch_SMD | ALPS Alpine SKRTLAE010 and SKRTLBE010 |
 | Button_Switch_SMD | SAMZO C4B1802110 |
+| Button_Switch_THT | NKK A12AP |
 | Connector | Hirose FH12-32S-0.5SVA |
 | Connector | Hirose FH34SRJ-24S-0.5SH |
 | Connector | Hanrun HR911105A |

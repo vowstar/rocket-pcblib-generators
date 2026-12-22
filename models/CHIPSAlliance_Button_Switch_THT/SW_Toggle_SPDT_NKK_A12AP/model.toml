@@ -1,0 +1,24 @@
+name = "SW_Toggle_SPDT_NKK_A12AP"
+category = "CHIPSAlliance_Button_Switch_THT"
+output = "CHIPSAlliance_Button_Switch_THT.3dshapes/SW_Toggle_SPDT_NKK_A12AP.step"
+license = "Apache-2.0"
+dimensional_reference = "https://www.nkkswitches.com/getContentAsset/ec610c90-d80f-4bd5-8775-ec6ae5892271/103f40c3-37c3-4151-8dd5-292d281261fe/Atoggles.pdf?language=en"
+appearance_reference = "https://item.szlcsc.com/7374781.html"
+through_board_features = true
+expected_solids = 6
+expected_bounds = [-2.36, -1.92, -3.1, 7.44, 3.92, 22.87641323]
+
+[materials.housing]
+srgb = [0.30, 0.29, 0.33]
+metallic = 0.0
+roughness = 0.6
+
+[materials.nickel]
+srgb = [0.80, 0.79, 0.77]
+metallic = 0.95
+roughness = 0.22
+
+[materials.gold]
+srgb = [0.91, 0.72, 0.32]
+metallic = 0.95
+roughness = 0.26
