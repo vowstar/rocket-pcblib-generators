@@ -1,0 +1,28 @@
+name = "R_Shunt_Prosemi_MLR06A_0612_1632Metric_Kelvin"
+category = "CHIPSAlliance_Resistor_SMD"
+output = "CHIPSAlliance_Resistor_SMD.3dshapes/R_Shunt_Prosemi_MLR06A_0612_1632Metric_Kelvin.step"
+license = "Apache-2.0"
+dimensional_reference = "https://atta.szlcsc.com/upload/public/pdf/source/20240306/75395223621CA5329EC54F6A27696AFE.pdf"
+appearance_reference = "https://item.szlcsc.com/22679766.html"
+expected_bounds = [-0.8, -1.6, 0, 0.8, 1.6, 0.35]
+expected_solids = 8
+
+[materials.coating]
+srgb = [0.16, 0.15, 0.17]
+metallic = 0.0
+roughness = 0.65
+
+[materials.tin]
+srgb = [0.82, 0.83, 0.85]
+metallic = 0.92
+roughness = 0.27
+
+[materials.mask]
+srgb = [0.09, 0.35, 0.24]
+metallic = 0.0
+roughness = 0.5
+
+[materials.ink]
+srgb = [0.94, 0.94, 0.92]
+metallic = 0.0
+roughness = 0.55
