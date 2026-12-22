@@ -1,0 +1,14 @@
+name = "MountingHole_4.22mm_Sinhoo_SMTSO3015CTJ_M3"
+category = "CHIPSAlliance_MountingHole"
+output = "CHIPSAlliance_MountingHole.3dshapes/MountingHole_4.22mm_Sinhoo_SMTSO3015CTJ_M3.step"
+license = "Apache-2.0"
+dimensional_reference = "https://atta.szlcsc.com/upload/public/pdf/source/20260403/E55B45A3F7027E4F5834A0BDABCCA80B.pdf"
+appearance_reference = "https://item.szlcsc.com/mro/3209257.html"
+expected_bounds = [-2.78, -2.78, -1.53, 2.78, 2.78, 1.50]
+expected_solids = 1
+through_board_features = true
+
+[materials.tin]
+srgb = [0.83, 0.84, 0.86]
+metallic = 0.92
+roughness = 0.27
