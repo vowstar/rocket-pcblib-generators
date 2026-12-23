@@ -1,0 +1,18 @@
+name = "R_Shunt_Vishay_WSKW0612_1632Metric_4Pin_Compact"
+category = "CHIPSAlliance_Resistor_SMD"
+output = "CHIPSAlliance_Resistor_SMD.3dshapes/R_Shunt_Vishay_WSKW0612_1632Metric_4Pin_Compact.step"
+license = "Apache-2.0"
+dimensional_reference = "https://www.vishay.com/docs/30332/wskw0612.pdf"
+appearance_reference = "https://item.szlcsc.com/4807062.html"
+expected_bounds = [-0.75, -1.525, 0, 0.75, 1.525, 0.457]
+expected_solids = 5
+
+[materials.coating]
+srgb = [0.13, 0.12, 0.14]
+metallic = 0.0
+roughness = 0.68
+
+[materials.tin]
+srgb = [0.82, 0.83, 0.85]
+metallic = 0.92
+roughness = 0.27

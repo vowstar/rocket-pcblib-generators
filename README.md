@@ -33,6 +33,7 @@ The library distributes STEP files. This repository contains their geometry cons
 | Package_SON | TI DSG0008A WSON-8 |
 | Package_SON | TECH PUBLIC DFN2510-10 |
 | Resistor_SMD | Prosemi MLR06A1R005F2 |
+| Resistor_SMD | Vishay WSKW0612 |
 
 Each model lives in `models/<library-category>/<model-name>/`.
 `generate.py` constructs its geometry. `model.toml` records output paths, source provenance, and a baseline asset hash where available.
