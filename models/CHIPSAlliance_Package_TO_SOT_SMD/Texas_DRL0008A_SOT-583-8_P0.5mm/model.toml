@@ -1,0 +1,23 @@
+name = "Texas_DRL0008A_SOT-583-8_P0.5mm"
+category = "CHIPSAlliance_Package_TO_SOT_SMD"
+output = "CHIPSAlliance_Package_TO_SOT_SMD.3dshapes/Texas_DRL0008A_SOT-583-8_P0.5mm.step"
+license = "Apache-2.0"
+dimensional_reference = "https://www.ti.com/lit/ds/symlink/tps2117.pdf"
+appearance_reference = "https://item.szlcsc.com/24017237.html"
+expected_bounds = [-0.8, -1.05, 0.0, 0.8, 1.05, 0.6]
+expected_solids = 10
+
+[materials.black]
+srgb = [0.14, 0.14, 0.155]
+metallic = 0.0
+roughness = 0.64
+
+[materials.tin]
+srgb = [0.78, 0.78, 0.8]
+metallic = 0.92
+roughness = 0.32
+
+[materials.dot]
+srgb = [0.38, 0.37, 0.36]
+metallic = 0.0
+roughness = 0.58

@@ -1,0 +1,19 @@
+name = "PinSocket_CONNFLY_DS1023-2x12SF11_2x12_P2.54mm_Vertical_MirroredNumbering"
+category = "CHIPSAlliance_Connector"
+output = "CHIPSAlliance_Connector.3dshapes/PinSocket_CONNFLY_DS1023-2x12SF11_2x12_P2.54mm_Vertical_MirroredNumbering.step"
+license = "Apache-2.0"
+dimensional_reference = "https://atta.szlcsc.com/upload/public/pdf/source/20250514/5E908E901601989E4A1220E692EE6F63.pdf"
+appearance_reference = "https://item.szlcsc.com/93458.html"
+through_board_features = true
+expected_bounds = [-1.52, -1.23, -3.0, 29.46, 3.77, 8.5]
+expected_solids = 25
+
+[materials.black]
+srgb = [0.14, 0.14, 0.155]
+metallic = 0.0
+roughness = 0.64
+
+[materials.gold]
+srgb = [0.97, 0.74, 0.31]
+metallic = 0.9
+roughness = 0.23

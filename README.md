@@ -10,6 +10,7 @@ The library distributes STEP files. This repository contains their geometry cons
 | Button_Switch_SMD | ALPS Alpine SKRTLAE010 and SKRTLBE010 |
 | Button_Switch_SMD | SAMZO C4B1802110 |
 | Button_Switch_THT | NKK A12AP |
+| Connector | CONNFLY DS1023-2x12SF11 |
 | Connector | Hirose FH12-32S-0.5SVA |
 | Connector | Hirose FH34SRJ-24S-0.5SH |
 | Connector | Hanrun HR911105A |
@@ -18,6 +19,7 @@ The library distributes STEP files. This repository contains their geometry cons
 | Connector | Kangnex WJ15EDGRC-3.81-04P |
 | Connector | Megastar ZX-HY2.0-8PWT |
 | Connector_Coaxial | Hirose U.FL-R-SMT-1 |
+| Connector_Coaxial | Kinghelm KH-SMA-KE-Z48H |
 | Converter_DCDC | Huawei NAE03S03-B |
 | Inductor_SMD | Sunlord WPN252010U |
 | LED | Worldsemi WS2812B-1313-V6 |
@@ -33,6 +35,7 @@ The library distributes STEP files. This repository contains their geometry cons
 | Package_SON | TI DQA0010A USON-10 |
 | Package_SON | TI DSG0008A WSON-8 |
 | Package_SON | TECH PUBLIC DFN2510-10 |
+| Package_TO_SOT_SMD | TI DCK0006A and DRL0008A |
 | Resistor_SMD | Prosemi MLR06A1R005F2 |
 | Resistor_SMD | Vishay WSKW0612 |
 

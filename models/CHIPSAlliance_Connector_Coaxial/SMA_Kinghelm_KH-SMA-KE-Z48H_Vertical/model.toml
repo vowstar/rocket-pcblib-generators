@@ -1,0 +1,19 @@
+name = "SMA_Kinghelm_KH-SMA-KE-Z48H_Vertical"
+category = "CHIPSAlliance_Connector_Coaxial"
+output = "CHIPSAlliance_Connector_Coaxial.3dshapes/SMA_Kinghelm_KH-SMA-KE-Z48H_Vertical.step"
+license = "Apache-2.0"
+dimensional_reference = "https://atta.szlcsc.com/upload/public/pdf/source/20260715/D95533B7A05405DE88D46C07416B2726.pdf"
+appearance_reference = "https://item.szlcsc.com/7879787.html"
+through_board_features = true
+expected_bounds = [-3.25, -3.25, -4.1, 3.25, 3.25, 9.45]
+expected_solids = 7
+
+[materials.gold]
+srgb = [0.97, 0.74, 0.31]
+metallic = 0.9
+roughness = 0.23
+
+[materials.ptfe]
+srgb = [0.96, 0.96, 0.91]
+metallic = 0.0
+roughness = 0.48
