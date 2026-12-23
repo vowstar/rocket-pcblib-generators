@@ -18,6 +18,7 @@ The library distributes STEP files. This repository contains their geometry cons
 | Connector | Kangnex WJ15EDGRC-3.81-04P |
 | Connector | Megastar ZX-HY2.0-8PWT |
 | Connector_Coaxial | Hirose U.FL-R-SMT-1 |
+| Converter_DCDC | Huawei NAE03S03-B |
 | Inductor_SMD | Sunlord WPN252010U |
 | LED | Worldsemi WS2812B-1313-V6 |
 | Oscillator | Skyworks Si569, 5 x 7 mm |

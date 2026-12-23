@@ -1,0 +1,43 @@
+name = "Huawei_NAE03S03-B"
+category = "CHIPSAlliance_Converter_DCDC"
+output = "CHIPSAlliance_Converter_DCDC.3dshapes/Huawei_NAE03S03-B.step"
+license = "Apache-2.0"
+dimensional_reference = "https://atta.szlcsc.com/upload/public/pdf/source/20230427/54D096EEF8619733B2F1FF6C09F1C5F0.pdf"
+appearance_reference = "https://item.szlcsc.com/6552797.html"
+expected_bounds = [-1.4, -1.5, 0.0, 1.4, 1.5, 1.6]
+expected_solids = 32
+
+[materials.edge]
+srgb = [0.68, 0.76, 0.61]
+metallic = 0.0
+roughness = 0.65
+
+[materials.mask]
+srgb = [0.16, 0.64, 0.56]
+metallic = 0.0
+roughness = 0.45
+
+[materials.copper_mask]
+srgb = [0.25, 0.19, 0.16]
+metallic = 0.08
+roughness = 0.46
+
+[materials.land]
+srgb = [0.95, 0.76, 0.46]
+metallic = 0.9
+roughness = 0.26
+
+[materials.ferrite]
+srgb = [0.45, 0.42, 0.41]
+metallic = 0.12
+roughness = 0.73
+
+[materials.tin]
+srgb = [0.84, 0.83, 0.82]
+metallic = 0.93
+roughness = 0.31
+
+[materials.ink]
+srgb = [0.97, 0.97, 0.94]
+metallic = 0.0
+roughness = 0.58
